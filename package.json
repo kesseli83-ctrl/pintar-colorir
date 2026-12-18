@@ -1,0 +1,11 @@
+{
+  "name": "pintar-colorir",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jogo de pintar e colorir para crianças",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  }
+}
